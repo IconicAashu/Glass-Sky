@@ -105,24 +105,9 @@ android/
 
 ---
 
-## 🏪 Publishing to Orion Store / Google Play
-
-1. Generate your production release keystore:
-   ```bash
-   keytool -genkey -v -keystore release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias release
-   ```
-2. Configure your signing credentials via environment variables or Gradle properties.
-3. Generate the signed release package:
-   ```bash
-   ./gradlew bundleRelease
-   ```
-4. Upload the generated `.aab` file from `app/build/outputs/bundle/release/` to the Orion Store / Google Play Developer Console.
-
----
-
 ## 👨‍💻 Developer Credit
 
-**Designed & Developed with ❤️ by Aashu**  
+**Designed & Developed by Aashu**  
 **Glass Sky**
 
 ---
