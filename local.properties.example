@@ -1,0 +1,4 @@
+﻿# Copy this file to local.properties and fill in your local paths and API keys.
+# Never commit local.properties to GitHub.
+sdk.dir=/path/to/Android/Sdk
+carto.api.key=YOUR_CARTO_API_KEY_HERE

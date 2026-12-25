@@ -1,0 +1,48 @@
+# Node & Web build artifacts
+node_modules/
+dist/
+coverage/
+
+# Android build outputs & caches
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android-sdk/
+*.apk
+*.aab
+*.dex
+
+# Local configuration files (contains local SDK path)
+local.properties
+android/local.properties
+
+# Keystores & signing keys
+*.keystore
+*.jks
+*.p12
+*.key
+debug.keystore
+android/app/debug.keystore
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS files & logs
+*.log
+.DS_Store
+Thumbs.db
+
+sign-release.ps1
+
